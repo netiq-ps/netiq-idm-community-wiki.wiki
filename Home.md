@@ -11,5 +11,5 @@ A place to share information about driver configurations.
 
 ### REST services
 
-* [AzureAD](../AzureAD)
+* [AzureAD](AzureAD)
 
