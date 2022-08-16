@@ -9,5 +9,5 @@
 
 ### REST services
 
-* AzureAD
+* [AzureAD](../AzureAD)
 
