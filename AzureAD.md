@@ -26,6 +26,10 @@ Replace `{domain}`, `{id}`, and `{secret}` with the values specific to your tena
 
 _TBD_
 
+## Migration to Microsoft Graph
+
+Microsoft has announced to retire the [Azure Active Directory (Azure AD) Graph](https://docs.microsoft.com/en-us/graph/migrate-azure-ad-graph-overview) API. With version 5.1.5, the Azure AD driver has therefore switched to using the Microsoft Graph API. As a number of property names have changed, you need to update your schema mapping. These changes are documented in [Property differences between Azure AD Graph and Microsoft Graph](https://docs.microsoft.com/en-us/graph/migrate-azure-ad-graph-property-differences). Using unknown property names do cause the driver to fail on startup.
+
 ## Resource types
 
 ### Administrative Units
