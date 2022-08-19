@@ -1,6 +1,6 @@
-# Welcome to the netiq-idm-community-driver-configs wiki!
+# Welcome to the netiq-idm-community-wiki!
 
-A place to share information about driver configurations.
+A place to share information about the specifics of connected systems and driver configurations.
 
 ## REST 
 
