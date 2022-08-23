@@ -22,9 +22,11 @@ When using [Microsoft Graph to manage Azure AD](https://docs.microsoft.com/en-us
 
 Replace `{domain}`, `{id}`, and `{secret}` with the values specific to your tenant.
 
-### Certificate (JWT) 
+### Certificate credentials
 
-_TBD_
+Applications can use a [JSON Web Token (JWT) assertion signed with a certificate](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-certificate-credentials) that the application owns for authentication. The resulting access token request looks like [this](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-client-creds-grant-flow#second-case-access-token-request-with-a-certificate).
+
+**TBD:** Subscriber configuration.
 
 ## Migration to Microsoft Graph
 
@@ -35,4 +37,3 @@ Microsoft has announced to retire the [Azure Active Directory (Azure AD) Graph](
 ### Administrative Units
 
 See <https://docs.microsoft.com/en-us/graph/api/resources/administrativeunit?view=graph-rest-1.0>.
-
