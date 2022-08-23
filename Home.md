@@ -1,15 +1,17 @@
-# Welcome to the netiq-idm-community-wiki!
+# Welcome to the netiq-idm-community-wiki
 
 A place to share information about the specifics of NetIQ Identity Manager and how to integrate with connected systems.
 
 ## Engine
+
+* [Auditing](Auditing)
 
 ### Deep dive articles on community
 
 * [Delving into and beyond the current-op](https://community.microfocus.com/cyberres/netiq-identity-governance-administration/idm/w/identity_mgr_tips/16484/delving-into-and-beyond-the-current-op-part-1)
 * [Manipulating node-sets in IDM via Set Operations](https://community.microfocus.com/cyberres/netiq-identity-governance-administration/idm/w/identity_mgr_tips/16494/manipulating-node-sets-in-idm-via-set-operations)
 
-## REST 
+## REST
 
 ### Domain translation
 
@@ -20,4 +22,3 @@ A place to share information about the specifics of NetIQ Identity Manager and h
 ### REST services
 
 * [AzureAD](AzureAD)
-
