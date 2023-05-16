@@ -22,3 +22,8 @@ A place to share information about the specifics of NetIQ Identity Manager and h
 ### REST services
 
 * [AzureAD](AzureAD)
+
+## Scripting
+
+* Plug-ins to the Identity Management Scripting scripting driver 
+  * <https://github.com/omnibond/idm-scripting>
