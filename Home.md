@@ -11,7 +11,13 @@ A place to share information about the specifics of NetIQ Identity Manager and h
 * [Delving into and beyond the current-op](https://community.microfocus.com/cyberres/netiq-identity-governance-administration/idm/w/identity_mgr_tips/16484/delving-into-and-beyond-the-current-op-part-1)
 * [Manipulating node-sets in IDM via Set Operations](https://community.microfocus.com/cyberres/netiq-identity-governance-administration/idm/w/identity_mgr_tips/16494/manipulating-node-sets-in-idm-via-set-operations)
 
-## REST
+### ECMAScript
+
+* Collections of ECMAScript functions
+  * <https://github.com/fchierad/IDM-ECMAlib>
+  * <https://github.com/lhaeger/dxqueue>
+
+## REST driver
 
 ### Domain translation
 
@@ -23,7 +29,12 @@ A place to share information about the specifics of NetIQ Identity Manager and h
 
 * [AzureAD](AzureAD)
 
-## Scripting
+## Scripting driver
 
 * Plug-ins to the Identity Management Scripting scripting driver 
   * <https://github.com/omnibond/idm-scripting>
+
+## Workflow
+
+* Collections of ECMAScript functions
+  * <https://github.com/fchierad/PRD>
